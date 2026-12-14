@@ -1,0 +1,10 @@
+streamlit
+python-dotenv
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-google-genai
+langchain-text-splitters
+langgraph
+pypdf
